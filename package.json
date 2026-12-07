@@ -1,0 +1,46 @@
+{
+  "name": "dsh-blootrue",
+  "description": "BlooTrue plugin for DeepSeek Harness: list your review widgets, get the embed code for your site, see where each widget is live",
+  "version": "0.1.0",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "locales.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "reviews", "google-reviews", "reviews-widget", "blootrue"],
+  "homepage": "https://www.blootrue.com/docs/agents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bloolab/dsh-blootrue.git"
+  },
+  "author": "BlooLab Technologies Inc. <info@blootrue.com>",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.2 <0.3.0"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  }
+}

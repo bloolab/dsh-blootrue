@@ -1,0 +1,6 @@
+# The BlooTrue plugin row. It registers BlooTrue's MCP server with the
+# Host's shared MCP manager; the user connects a BlooTrue account from the
+# plugin's page on the Plugins page (OAuth, read-only scope widgets:read).
+- insert:
+    - id: blootrue
+      name: dsh-blootrue
